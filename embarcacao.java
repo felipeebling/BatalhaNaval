@@ -10,7 +10,7 @@ package com.mycompany.batalhanaval;
  */
 public class embarcacao {
     
-    static char[] abc = {'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J'};
+    static char[] abc = {'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J'}; // usado para ver a letra e pega a posicao + 1 para pegar o valor ex a = 1 
   
     
     int tamanho;
